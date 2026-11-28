@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output (gerado pelo Vite)
+react-app/dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Vercel
+.vercel
+.vercel
